@@ -1,0 +1,2 @@
+# minishell
+a rust work
